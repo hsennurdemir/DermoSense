@@ -1,0 +1,61 @@
+[
+  {
+    "catalogue_key": "real-caudalie-vinohydra-rich-50ml-20261130",
+    "name": "VinoHydra Yoğun Nemlendirici Bakım Kremi 50 mL",
+    "brand": "Caudalie",
+    "category": "moisturizer",
+    "source_url": "https://tr.caudalie.com/p/435/sos-yogun-nemlendirici-bakim-kremi-vinohydra-335.html",
+    "checked_on": "2026-11-30",
+    "formula_code": "392/003",
+    "skin_types": ["dry"],
+    "skin_type_statement": "Üretici: kuru/çok kuru ve hassas ciltler.",
+    "raw_inci": "AQUA/WATER/EAU, GLYCERIN, COCO-CAPRYLATE/CAPRATE, SQUALANE, ETHYL OLEATE, CETEARYL ALCOHOL, BUTYROSPERMUM PARKII (SHEA) BUTTER EXTRACT, VITIS VINIFERA (GRAPE) FRUIT WATER, POTASSIUM CETYL PHOSPHATE, PALMITOYL GRAPE SEED EXTRACT, CETEARYL WHEAT STRAW GLYCOSIDES, CETEARYL GLUCOSIDE, HYDROGENATED CASTOR OIL/SEBACIC ACID COPOLYMER, HYDROGENATED OLIVE OIL STEARYL ESTERS, CARBOMER, TOCOPHERYL ACETATE, CAPRYLYL GLYCOL, POTASSIUM SORBATE, HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL, SODIUM HYDROXIDE, TOCOPHEROL, VITIS VINIFERA (GRAPE) JUICE, CITRIC ACID, SODIUM HYALURONATE, SODIUM BENZOATE, PARFUM (FRAGRANCE)."
+  },
+  {
+    "catalogue_key": "real-caudalie-vinohydra-cleanser-150ml-20261130",
+    "name": "VinoHydra Nemlendirici Temizleme Jeli 150 mL",
+    "brand": "Caudalie",
+    "category": "cleanser",
+    "source_url": "https://tr.caudalie.com/p/467/nemlendirici-temizleme-jeli-vinohydra-467.html",
+    "checked_on": "2026-11-30",
+    "formula_code": "396/011",
+    "skin_types": ["dry"],
+    "skin_type_statement": "Üretici: kuru ve hassas ciltler için formüle edilmiştir.",
+    "raw_inci": "AQUA/WATER/EAU, DECYL GLUCOSIDE, GLYCERIN, DISODIUM COCOYL GLUTAMATE, PROPANEDIOL, VITIS VINIFERA (GRAPE) FRUIT WATER, PANTHENOL, ACACIA SENEGAL GUM, SUCROSE COCOATE, XANTHAN GUM, CITRIC ACID, CAPRYLYL GLYCOL, GLYCERYL CAPRYLATE/CAPRATE, POTASSIUM SORBATE, SODIUM BENZOATE, ALOE BARBADENSIS LEAF JUICE POWDER, VITIS VINIFERA (GRAPE) JUICE, SODIUM HYALURONATE, PARFUM (FRAGRANCE)."
+  },
+  {
+    "catalogue_key": "real-cerave-moisturizing-cream-20261130",
+    "name": "Nemlendirici Krem",
+    "brand": "CeraVe",
+    "category": "moisturizer",
+    "source_url": "https://www.cerave.com.tr/cilt-bakimi/nemlendirici-krem",
+    "checked_on": "2026-11-30",
+    "formula_code": "D213768/2",
+    "skin_types": ["dry"],
+    "skin_type_statement": "Üretici: kuru ve çok kuru yüz/vücut ciltleri; hassas ciltlere uygun.",
+    "raw_inci": "AQUA/WATER, GLYCERIN, CETEARYL ALCOHOL, CAPRYLIC/CAPRIC TRIGLYCERIDE, CETYL ALCOHOL, CETEARETH-20, PETROLATUM, POTASSIUM PHOSPHATE, CERAMIDE NP, CERAMIDE AP, CERAMIDE EOP, CARBOMER, DIMETHICONE, BEHENTRIMONIUM METHOSULFATE, SODIUM LAUROYL LACTYLATE, SODIUM HYALURONATE, CHOLESTEROL, PHENOXYETHANOL, DISODIUM EDTA, DIPOTASSIUM PHOSPHATE, TOCOPHEROL, PHYTOSPHINGOSINE, XANTHAN GUM, ETHYLHEXYLGLYCERIN."
+  },
+  {
+    "catalogue_key": "real-cerave-hydrating-cleanser-20261130",
+    "name": "Nemlendiren Temizleyici",
+    "brand": "CeraVe",
+    "category": "cleanser",
+    "source_url": "https://www.cerave.com.tr/cilt-bakimi/nemlendiren-yuz-temizleyici",
+    "checked_on": "2026-11-30",
+    "skin_types": ["normal", "dry"],
+    "skin_type_statement": "Üretici ürün sayfası: normal/kuruya dönük ciltler. Hassas cilt bilgisi ayrıca resmî sampling sayfasında belirtilmiştir.",
+    "sensitivity_source_url": "https://www.cerave.com.tr/sampling",
+    "raw_inci": "AQUA/WATER, GLYCERIN, CETEARYL ALCOHOL, PEG-40 STEARATE, STEARYL ALCOHOL, POTASSIUM PHOSPHATE, CERAMIDE NP, CERAMIDE AP, CERAMIDE EOP, CARBOMER, GLYCERYL STEARATE, BEHENTRIMONIUM METHOSULFATE, SODIUM LAUROYL LACTYLATE, SODIUM HYALURONATE, CHOLESTEROL, PHENOXYETHANOL, DISODIUM EDTA, DIPOTASSIUM PHOSPHATE, TOCOPHEROL, PHYTOSPHINGOSINE, XANTHAN GUM, CETYL ALCOHOL, POLYSORBATE 20, ETHYLHEXYLGLYCERIN."
+  },
+  {
+    "catalogue_key": "real-nivea-sensitive-face-spf50-50ml-20261130",
+    "name": "Sun Hassas Yatıştıran Nemlendirici Yüz Güneş Kremi SPF50 50 mL",
+    "brand": "Nivea",
+    "category": "sunscreen",
+    "source_url": "https://www.nivea.com.tr/urunler/nivea-sun-hassas-yat%C4%B1%C5%9Ft%C4%B1ran-nemlendirici-yuez-guene%C5%9F-kremi-spf50-40059006121750082.html",
+    "checked_on": "2026-11-30",
+    "skin_types": [],
+    "skin_type_statement": "Üretici hassas cilt olarak tanımlar; kuru/karma/normal/yağlı cilt tipi henüz doğrulanmadı.",
+    "raw_inci": "Aqua, Homosalate, Alcohol Denat., Butyl Methoxydibenzoylmethane, Ethylhexyl Salicylate, Butylene Glycol Dicaprylate/Dicaprate, Ethylhexyl Triazone, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Cyclomethicone, Phenylbenzimidazole Sulfonic Acid, Silica, Tapioca Starch, Behenyl Alcohol, Cetearyl Alcohol, Methylpropanediol, Glycerin, Glycyrrhiza Inflata Root Extract, Tocopheryl Acetate, Sodium Stearoyl Glutamate, Xanthan Gum, Carbomer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Sodium Chloride, Sodium Hydroxide, Dimethicone, Trisodium EDTA, Caprylyl Glycol, Ethylhexylglycerin."
+  }
+]

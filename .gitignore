@@ -1,0 +1,31 @@
+# Local secrets and runtime data
+.env
+.env.*
+!.env.example
+.local/
+*.pem
+*.key
+*.p12
+*.mobileprovision
+*.jks
+*.keystore
+*.sql.gz
+*.dump
+# Generated files
+node_modules/
+.npm-cache/
+.dart_tool/
+.flutter-plugins-dependencies
+build/
+coverage/
+Pods/
+.symlinks/
+ephemeral/
+xcuserdata/
+.idea/
+*.iml
+*.log
+.DS_Store
+local.properties
+Generated.xcconfig
+flutter_export_environment.sh

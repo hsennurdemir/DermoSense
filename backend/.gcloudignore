@@ -1,0 +1,14 @@
+**
+!Dockerfile
+!package.json
+!package-lock.json
+!src/
+!src/**
+!catalogue/
+!catalogue/product_images.json
+!.local/
+!.local/product-images/
+!.local/product-images/*.jpg
+!.local/product-images/*.png
+!.local/product-images/*.webp
+!.local/product-images/*.avif

@@ -1,0 +1,36 @@
+{
+  "brands": [
+    "Maruderm",
+    "La Roche-Posay",
+    "Bioderma",
+    "Sebamed",
+    "Avène",
+    "Cream Co.",
+    "Caudalie",
+    "CeraVe",
+    "Nivea"
+  ],
+  "categories": [
+    "cleanser",
+    "moisturizer",
+    "sunscreen"
+  ],
+  "excluded_categories": [
+    "serum"
+  ],
+  "skin_types": [
+    "combination",
+    "oily",
+    "dry",
+    "normal"
+  ],
+  "target_products_per_skin_type_and_category": 10,
+  "sensitivity_levels": [
+    "none",
+    "low",
+    "medium",
+    "high"
+  ],
+  "review_products_with_user_before_import": true,
+  "note": "Marka ve katalog tercihlerini kaydeder. Yeni ürün veya profil migration'ı çalıştırmaz."
+}

@@ -1,0 +1,31 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {spawnSync} from 'node:child_process';
+import crypto from 'node:crypto';
+const backend=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const root=path.join(backend,'.local','cloud-deploy',new Date().toISOString().replaceAll(':','-').replaceAll('.','-'));
+const staging=path.join(root,'backend');
+fs.mkdirSync(staging,{recursive:true,mode:0o700});
+for(const file of ['Dockerfile','.dockerignore','.gcloudignore','package.json','package-lock.json'])fs.copyFileSync(path.join(backend,file),path.join(staging,file));
+fs.cpSync(path.join(backend,'src'),path.join(staging,'src'),{recursive:true});
+fs.mkdirSync(path.join(staging,'catalogue'),{recursive:true});
+const manifest=JSON.parse(fs.readFileSync(path.join(backend,'catalogue','product_images.json'),'utf8'));
+fs.copyFileSync(path.join(backend,'catalogue','product_images.json'),path.join(staging,'catalogue','product_images.json'));
+const images=path.join(staging,'.local','product-images');fs.mkdirSync(images,{recursive:true});
+let count=0;
+for(const record of Object.values(manifest.images)){
+ if(!/^[a-z0-9-]+\.(jpg|png|webp|avif)$/.test(record.fileName))throw new Error('Unexpected image filename.');
+ const source=path.join(backend,'.local','product-images',record.fileName);
+ const bytes=fs.readFileSync(source);
+ if(record.sha256 && crypto.createHash('sha256').update(bytes).digest('hex')!==record.sha256)throw new Error('Image checksum mismatch.');
+ fs.copyFileSync(source,path.join(images,record.fileName));count++;
+}
+const archive=path.join(root,'dermosense-backend.tar.gz');
+const result=spawnSync('/usr/bin/tar',['-czf',archive,'-C',staging,'.'],{encoding:'utf8'});
+if(result.status!==0)throw new Error('Cloud package creation failed.');
+fs.chmodSync(archive,0o600);
+const listing=spawnSync('/usr/bin/tar',['-tzf',archive],{encoding:'utf8'});
+if(listing.status!==0||listing.stdout.split('\n').some(name=>/\/(?:\.env(?:\.|$)|cloud-backups\/|node_modules\/)|\.sql(?:$|\.)/.test(name)))throw new Error('Cloud package validation failed.');
+const bytes=fs.readFileSync(archive);
+console.log(JSON.stringify({archive,productImages:count,bytes:bytes.length,sha256:crypto.createHash('sha256').update(bytes).digest('hex'),containsDatabaseBackup:false,containsEnvFile:false}));

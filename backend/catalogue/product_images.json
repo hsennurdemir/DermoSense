@@ -1,0 +1,420 @@
+{
+  "version": 1,
+  "images": {
+    "real-avene-cleanance-aqua-gel-20261206": {
+      "fileName": "real-avene-cleanance-aqua-gel-20261206.webp",
+      "sourcePage": "https://www.eau-thermale-avene.com.tr/p/cleanance-aqua-gel-aqua-cream-in-gel-3282770146394-89ed5d25",
+      "imageUrl": "https://media-pierre-fabre.wedia-group.com/api/wedia/dam/transform/u5wa3z31qn5secp3cjodnoab9y96jxy3b16384y/u5wa3z31qn5secp3cjodnoab9y96jxy3b16384y?t=resize&width=300&height=300",
+      "checkedOn": "2026-12-06",
+      "sha256": "1e16933a277b87b317968d8f754f63d74f1c4a7c3c261ae1a758cc7324467ea9"
+    },
+    "real-avene-cleanance-spf50-50ml-20261206": {
+      "fileName": "real-avene-cleanance-spf50-50ml-20261206.webp",
+      "sourcePage": "https://www.eau-thermale-avene.com.tr/p/cleanance-spf50-3282770149548-89ed5d25",
+      "imageUrl": "https://media-pierre-fabre.wedia-group.com/api/wedia/dam/transform/u5wa3z31qn5se8zaxwqp7kemiyfr1p93eocgqro/u5wa3z31qn5se8zaxwqp7kemiyfr1p93eocgqro?t=resize&width=300&height=300",
+      "checkedOn": "2026-12-06",
+      "sha256": "21f17f615efc324eb5e7a0ffef8d91b5bdedfd79467dfe0a7b2ad59c44229cd5"
+    },
+    "real-avene-cleanance-cleansing-gel-20261206": {
+      "fileName": "real-avene-cleanance-cleansing-gel-20261206.webp",
+      "sourcePage": "https://www.eau-thermale-avene.com.tr/p/cleanance-cleansing-gel-3282770139204-89ed5d25",
+      "imageUrl": "https://media-pierre-fabre.wedia-group.com/api/wedia/dam/transform/u5wa3z31qn5seqqa8iiz9iy4aqb43sji7wsncdo/u5wa3z31qn5seqqa8iiz9iy4aqb43sji7wsncdo?t=resize&width=300&height=300",
+      "checkedOn": "2026-12-06",
+      "sha256": "320759027b21cd9354e5c6d2269643d6b66e63c83c7eba5e721b5251116139e2"
+    },
+    "real-avene-cream-spf50-50ml-20261206": {
+      "fileName": "real-avene-cream-spf50-50ml-20261206.webp",
+      "sourcePage": "https://www.eau-thermale-avene.com.tr/p/cream-spf50-3282770149494-89ed5d25",
+      "imageUrl": "https://media-pierre-fabre.wedia-group.com/api/wedia/dam/transform/u5wa3z31qn5se8zaxwqp7kemiycmkyegqo3bqiy/u5wa3z31qn5se8zaxwqp7kemiycmkyegqo3bqiy?t=resize&width=300&height=300",
+      "checkedOn": "2026-12-06",
+      "sha256": "fd07060a0610cd97d34828e2ce81463f69ce49e3d2c7424af2f4e786a4532a5f"
+    },
+    "real-avene-hydrance-light-40ml-20261206": {
+      "fileName": "real-avene-hydrance-light-40ml-20261206.webp",
+      "sourcePage": "https://www.eau-thermale-avene.com.tr/p/hydrance-light-nemlendirici-emuelsiyon-3282770208962-89ed5d25",
+      "imageUrl": "https://media-pierre-fabre.wedia-group.com/api/wedia/dam/transform/u5wa3z31qn5sjqfkxqz75jw7ywcmkyegqo3bqiy/u5wa3z31qn5sjqfkxqz75jw7ywcmkyegqo3bqiy?t=resize&width=300&height=300",
+      "checkedOn": "2026-12-06",
+      "sha256": "fdddb7f8f351bc79b85b1c2646e083a41c00c62828db11e939338e6f0d24bcb1"
+    },
+    "real-avene-hydrance-rich-40ml-20261206": {
+      "fileName": "real-avene-hydrance-rich-40ml-20261206.webp",
+      "sourcePage": "https://www.eau-thermale-avene.com.tr/p/hydrance-rich-nemlendirici-krem-3282779390132-89ed5d25",
+      "imageUrl": "https://media-pierre-fabre.wedia-group.com/api/wedia/dam/transform/u5wa3z31qn5seci6xj4oc5a8fdanwacazis1bto/u5wa3z31qn5seci6xj4oc5a8fdanwacazis1bto?t=resize&width=300&height=300",
+      "checkedOn": "2026-12-06",
+      "sha256": "785c89979b0a8c35ab32a5eff3679045d45f13688c19ed969d29524af259d948"
+    },
+    "real-avene-hydrance-uv-light-spf30-20261206": {
+      "fileName": "real-avene-hydrance-uv-light-spf30-20261206.webp",
+      "sourcePage": "https://www.eau-thermale-avene.com.tr/p/hydrance-uv-light-nemlendirici-emuelsiyon-3282770208788-89ed5d25",
+      "imageUrl": "https://media-pierre-fabre.wedia-group.com/api/wedia/dam/transform/u5wa3z31qn5sjqfkxqz75jw7yszph3ibr8dswge/u5wa3z31qn5sjqfkxqz75jw7yszph3ibr8dswge?t=resize&width=300&height=300",
+      "checkedOn": "2026-12-06",
+      "sha256": "ea7cfda7e35d34f1d246ac2861ead290fcff21f83b0576f740e3326fe3dc587a"
+    },
+    "real-avene-tolerance-hydra10-cream-20261206": {
+      "fileName": "real-avene-tolerance-hydra10-cream-20261206.webp",
+      "sourcePage": "https://www.eau-thermale-avene.com.tr/p/tolerance-hydra-10-nemlendirici-krem-3282770388336-89ed5d25",
+      "imageUrl": "https://media-pierre-fabre.wedia-group.com/api/wedia/dam/transform/u5wa3z31qn5sei9prnptpb4q74zph3ibr8dswge/u5wa3z31qn5sei9prnptpb4q74zph3ibr8dswge?t=resize&width=300&height=300",
+      "checkedOn": "2026-12-06",
+      "sha256": "eb232b73e43ab4ccebe039cc643a5b88a2a06b79ea71ab9635cd69cf46733905"
+    },
+    "real-avene-antiage-spf50-50ml-20261206": {
+      "fileName": "real-avene-antiage-spf50-50ml-20261206.webp",
+      "sourcePage": "https://www.eau-thermale-avene.com.tr/p/yaslanma-karsiti-guenes-bakimi-spf-50-3282770072655-89ed5d25",
+      "imageUrl": "https://media-pierre-fabre.wedia-group.com/api/wedia/dam/transform/u5wa3z31qn5sjujxu1y169ck31zph3ibr8dswge/out?t=resize&height=400",
+      "checkedOn": "2026-12-06",
+      "sha256": "c87ba593dc541b2ffdd8447293b3c4c36f2dc019c605fd4eb24372bfae59c3b3"
+    },
+    "real-caudalie-vinoclean-foam-150ml-20261206": {
+      "fileName": "real-caudalie-vinoclean-foam-150ml-20261206.webp",
+      "sourcePage": "https://tr.caudalie.com/p/307C/vinoclean-temizleme-kopugu-307c.html",
+      "imageUrl": "https://caudalie-europe.imgix.net/media/catalog/product/1/_/1_heroshot_mousse_nettoyante.jpg?auto=format,compress&cs=srgb&fm=auto&w=1200",
+      "checkedOn": "2026-12-06",
+      "sha256": "3fb2b36542a36bc7c7e4586f1d12e4d685827270c36ab87db8c0ad9446a19369"
+    },
+    "real-caudalie-vinohydra-gel-60ml-20261206": {
+      "fileName": "real-caudalie-vinohydra-gel-60ml-20261206.webp",
+      "sourcePage": "https://tr.caudalie.com/p/439/nemlendirici-jel-vinohydra-439.html",
+      "imageUrl": "https://caudalie-europe.imgix.net/media/catalog/product/1/_/1_vinohydra_gel_e_packshot_caudalie.jpg?auto=format,compress&cs=srgb&fm=auto&w=1200",
+      "checkedOn": "2026-12-06",
+      "sha256": "0b1384727b0ebd46e93f4e7f94cce3bc980650fced1682712211241f4001d837"
+    },
+    "real-caudalie-vinohydra-cleanser-150ml-20261130": {
+      "fileName": "real-caudalie-vinohydra-cleanser-150ml-20261130.webp",
+      "sourcePage": "https://tr.caudalie.com/p/467/nemlendirici-temizleme-jeli-vinohydra-467.html",
+      "imageUrl": "https://caudalie-europe.imgix.net/media/catalog/product/1/_/1_vinohydra_gelee_packshot_caudalie-fr_1.jpg?auto=format,compress&cs=srgb&fm=auto&w=1200",
+      "checkedOn": "2026-12-06",
+      "sha256": "21a8fabdff4e1fffc2c0865e966bc2b38dff9c08632f498150bb39b691c30ef0"
+    },
+    "real-caudalie-vinohydra-rich-50ml-20261130": {
+      "fileName": "real-caudalie-vinohydra-rich-50ml-20261130.webp",
+      "sourcePage": "https://tr.caudalie.com/p/435/sos-yogun-nemlendirici-bakim-kremi-vinohydra-335.html",
+      "imageUrl": "https://caudalie-europe.imgix.net/media/catalog/product/1/_/1_vinohydra_cre_me_intense_pot_packshot_caudalie.jpg?auto=format,compress&cs=srgb&fm=auto&w=1200",
+      "checkedOn": "2026-12-06",
+      "sha256": "5f8a5b0f894b9f40b30ea3a9c0436dd77759be8546a42d5274b43dbb32ae5af4"
+    },
+    "real-caudalie-vinopure-cleanser-75ml-20261206": {
+      "fileName": "real-caudalie-vinopure-cleanser-75ml-20261206.webp",
+      "sourcePage": "https://tr.caudalie.com/p/505R1C/salisilik-asit-arindirici-temizleme-jeli-vinopure-505r1c.html",
+      "imageUrl": "https://caudalie-europe.imgix.net/media/catalog/product/1/_/1_vinopure_gele_e_75ml_caudalie_packshot_offwhite_travel-size.jpg?auto=format,compress&cs=srgb&fm=auto&w=1200",
+      "checkedOn": "2026-12-06",
+      "sha256": "0179eded71f5c562ed1706db88103bc26f94412a4b46685e795782aa1f183548"
+    },
+    "real-caudalie-vinopure-fluid-60ml-20261206": {
+      "fileName": "real-caudalie-vinopure-fluid-60ml-20261206.webp",
+      "sourcePage": "https://tr.caudalie.com/p/501R1/vinopure-akne-karsiti-matlastirici-fluid-krem-501r1.html",
+      "imageUrl": "https://caudalie-europe.imgix.net/media/catalog/product/1/_/1_vinopure_fluide_packshot_caudalie_2.jpg?auto=format,compress&cs=srgb&fm=auto&w=1200",
+      "checkedOn": "2026-12-06",
+      "sha256": "f4bd5b29a0cb670c96f9f389f5720d5c2ad53f1f6ffa1abd8fd60fc5523718b6"
+    },
+    "real-cerave-foaming-cleanser-20261206": {
+      "fileName": "real-cerave-foaming-cleanser-20261206.webp",
+      "sourcePage": "https://www.cerave.com.tr/cilt-bakimi/kopuren-temizleyici",
+      "imageUrl": "https://www.cerave.com.tr/-/media/project/loreal/brand-sites/cerave/emea/tr/scx/pdp-packshot/packshots/lg/cerave-rn-grseller_desktop-kpren-temzleyc-473ml.jpg?rev=5873e4e2daed4735bcd110635bb5dfbe",
+      "checkedOn": "2026-12-06",
+      "sha256": "f03d7423b7ac61b6198c92bc1e14b14c0085e552e2835423d2ab3bc8b7427495"
+    },
+    "real-cerave-hydrating-cleanser-20261130": {
+      "fileName": "real-cerave-hydrating-cleanser-20261130.webp",
+      "sourcePage": "https://www.cerave.com.tr/cilt-bakimi/nemlendiren-yuz-temizleyici",
+      "imageUrl": "https://www.cerave.com.tr/-/media/project/loreal/brand-sites/cerave/emea/tr/scx/pdp-packshot/packshots/lg/cerave-rn-grseller_desktop-nemlendren-temzleyc-473ml.jpg?rev=74e17c5544924aab8cb6c4229b5658d4",
+      "checkedOn": "2026-12-06",
+      "sha256": "20b899b39845a9e161dc3852ac99a333d438ba3b9519f0ac97d43b27675e451f"
+    },
+    "real-cerave-moisturizing-cream-20261130": {
+      "fileName": "real-cerave-moisturizing-cream-20261130.webp",
+      "sourcePage": "https://www.cerave.com.tr/cilt-bakimi/nemlendirici-krem",
+      "imageUrl": "https://www.cerave.com.tr/-/media/project/loreal/brand-sites/cerave/emea/tr/scx/pdp-packshot/packshots/crem-new-packshot/mc-1-lg.webp?rev=-1",
+      "checkedOn": "2026-12-06",
+      "sha256": "0cafb8346fd864a96caf8186259b95c5a31a1c59a3875937274f105af5c6cc24"
+    },
+    "real-cerave-lotion-20261206": {
+      "fileName": "real-cerave-lotion-20261206.webp",
+      "sourcePage": "https://www.cerave.com.tr/cilt-bakimi/gunluk-nemlendirici-losyon",
+      "imageUrl": "https://www.cerave.com.tr/-/media/project/loreal/brand-sites/cerave/emea/tr/scx/pdp-packshot/packshots/lg/cerave-rn-grseller_desktop-nemlendrc-losyon-473ml.jpg?rev=215d77d0529d4e20ac76d63843845312",
+      "checkedOn": "2026-12-06",
+      "sha256": "2aa6648afb01b9fa35a0d17ddc9619a7dcf91640d4a29a0f21b561b87cb93e40"
+    },
+    "real-cerave-face-spf50-52ml-20261206": {
+      "fileName": "real-cerave-face-spf50-52ml-20261206.jpg",
+      "sourcePage": "https://www.cerave.com.tr/cilt-bakimi/nemlendirici-yuz-kremi-spf-50",
+      "imageUrl": "https://www.cerave.com.tr/-/media/project/loreal/brand-sites/cerave/emea/tr/scx/pdp-packshot/packshots/lg/cerave-rn-grseller_desktop-spf50-52ml.jpg?rev=fd4506bb1f3147e9bb72b3e0fa9deca6",
+      "checkedOn": "2026-12-06",
+      "sha256": "9b22b9eec1ead84b85f461cee07c33058e66f106da2f8192f9038024e9a302df"
+    },
+    "real-cerave-oil-control-20261206": {
+      "fileName": "real-cerave-oil-control-20261206.jpg",
+      "sourcePage": "https://www.cerave.com.tr/cilt-bakimi/yaglanma-karsiti-nemlendirici-yuz-kremi",
+      "imageUrl": "https://www.cerave.com.tr/-/media/project/loreal/brand-sites/cerave/emea/tr/scx/products/pdp/packshot-images/oil-control-gel/oil-control-six-lg.jpg?rev=-1",
+      "checkedOn": "2026-12-06",
+      "sha256": "1a98c97b4a2e00fe20011b0a34bf3c4bdfa106b03722fe9e177ff9537fa26a71"
+    },
+    "real-lrp-uvmune-hydrating-50ml-20261206": {
+      "fileName": "real-lrp-uvmune-hydrating-50ml-20261206.webp",
+      "sourcePage": "https://www.laroche-posay.com.tr/anthelios-uvmune-400-hydrating-cream-spf50",
+      "imageUrl": "https://www.laroche-posay.com.tr/-/media/project/loreal/brand-sites/lrp/emea/tr/products/anthelios/anthelios-uvmune400-hydrating-cream-spf50-plus/larocheposayproductpagesunantheliosuvmune400creamapspf503337875797665frontpng.png?sc_lang=tr-tr",
+      "checkedOn": "2026-12-06",
+      "sha256": "5e5e56891ec8aa208c3796a67a5b83ad2887cfe953f52b8d996c349f3e221019"
+    },
+    "real-lrp-uvmune-fluid-50ml-20261206": {
+      "fileName": "real-lrp-uvmune-fluid-50ml-20261206.webp",
+      "sourcePage": "https://www.laroche-posay.com.tr/anthelios-uvmune-400-fluid-yuz-gunes-kremi",
+      "imageUrl": "https://www.laroche-posay.com.tr/-/media/project/loreal/brand-sites/lrp/emea/tr/products/anthelios/anthelios-uvmune-400-invisible-fluid-spf50--plus-non-perfumed/uvmune-packshot-0.png",
+      "checkedOn": "2026-12-06",
+      "sha256": "d7d984c0fa48f19a30c22dc0a4d5c18b6e88188c0e53e1ae6a876f9d9027757d"
+    },
+    "real-lrp-uvmune-oil-fluid-50ml-20261206": {
+      "fileName": "real-lrp-uvmune-oil-fluid-50ml-20261206.webp",
+      "sourcePage": "https://www.laroche-posay.com.tr/anthelios-uvmune-400-oil-control-fluid-spf50-plus",
+      "imageUrl": "https://www.laroche-posay.com.tr/-/media/project/loreal/brand-sites/lrp/master/dmi/products/anthelios/anthelios-uvmune-400-oil-control-fluid-spf50-plus/lrp-anthelios-uvmune-400-fluide-oil-ap-50ml-tube-front.png",
+      "checkedOn": "2026-12-06",
+      "sha256": "a4ef9bf7ecf08aa0ee8acf339d8aceee701befcf5938b1d1c30e15a2c174505b"
+    },
+    "real-lrp-uvmune-oil-gel-50ml-20261206": {
+      "fileName": "real-lrp-uvmune-oil-gel-50ml-20261206.webp",
+      "sourcePage": "https://www.laroche-posay.com.tr/anthelios-dry-touch-spf50-gunes-koruyucu",
+      "imageUrl": "https://www.laroche-posay.com.tr/-/media/project/loreal/brand-sites/lrp/master/dmi/products/anthelios/anthelios-uvmune-oil-control-gel-cream-spf50-plus-non-perfumed/lrp-anthelios-uvmune-400-oil-gel-cream-sp-bottle-packshot-front.png",
+      "checkedOn": "2026-12-06",
+      "sha256": "e7459b547b3e1450d3f2a9a2a770d72bd5f270885507b38e87a282bcc120a240"
+    },
+    "real-lrp-effaclar-k-plus-20261206": {
+      "fileName": "real-lrp-effaclar-k-plus-20261206.webp",
+      "sourcePage": "https://www.laroche-posay.com.tr/yagli-ciltler-icin-effaclar-k-sebum-duzenleyici-krem",
+      "imageUrl": "https://www.laroche-posay.com.tr/-/media/project/loreal/brand-sites/lrp/emea/tr/products/effaclar/effaclar-k-plus/larocheposayfacecareeffaclark30ml3337872419638front.png",
+      "checkedOn": "2026-12-06",
+      "sha256": "24a24440405b26df5547a5576887f42aea0d8efa46b390c7ecd356ba09c6a75f"
+    },
+    "real-lrp-effaclar-cleansing-200ml-20261206": {
+      "fileName": "real-lrp-effaclar-cleansing-200ml-20261206.webp",
+      "sourcePage": "https://www.laroche-posay.com.tr/effaclar-temizleme-jeli",
+      "imageUrl": "https://www.laroche-posay.com.tr/-/media/project/loreal/brand-sites/lrp/emea/tr/products/effaclar/effaclar-cleansing-foaming-gel/la-roche-posay-productpage-acne-effaclar-cleansing-foaming-gel-m-400ml-3337872411991-zoom-front.png",
+      "checkedOn": "2026-12-06",
+      "sha256": "126376308c72e56af204f0413c6a93624fb5c8cc8a90c764ed1c0ab0dd52af56"
+    },
+    "real-lrp-toleriane-caring-wash-200ml-20261206": {
+      "fileName": "real-lrp-toleriane-caring-wash-200ml-20261206.webp",
+      "sourcePage": "https://www.laroche-posay.com.tr/hassas-ciltler-icin-toleriane-nemlendirici-jel",
+      "imageUrl": "https://www.laroche-posay.com.tr/-/media/project/loreal/brand-sites/lrp/emea/tr/products/toleriane/caring-wash/la-roche-posay-productpage-sensitive-allergic-toleriane-caring-wash-400ml-3337875545778-front.png",
+      "checkedOn": "2026-12-06",
+      "sha256": "ff938f5d88c1b9f6d28403efbb0dc05b81841ec2ed7e97332f553a2d5e843f0a"
+    },
+    "real-lrp-toleriane-foaming-gel-20261206": {
+      "fileName": "real-lrp-toleriane-foaming-gel-20261206.webp",
+      "sourcePage": "https://www.laroche-posay.com.tr/toleriane-foaming-gel-hydrating-purifying-double-cleanser",
+      "imageUrl": "https://www.laroche-posay.com.tr/-/media/project/loreal/brand-sites/lrp/emea/tr/products/toleriane/toleriane-foaming-gel-hydrating-purifying-double-cleanser/lrp-toleriane-foam-in-gel-hydrating-purifying-double-cleanser-pack-front.png",
+      "checkedOn": "2026-12-06",
+      "sha256": "c31aad23e132d051a04cfce9ec402c79d63452388eed643030b9da4dd67d2f51"
+    },
+    "real-lrp-toleriane-sensitive-riche-40ml-20261206": {
+      "fileName": "real-lrp-toleriane-sensitive-riche-40ml-20261206.webp",
+      "sourcePage": "https://www.laroche-posay.com.tr/toleriane-sensitive-riche-nemlendirici",
+      "imageUrl": "https://www.laroche-posay.com.tr/-/media/project/loreal/brand-sites/lrp/emea/tr/products/toleriane/sensitive-riche/la-roche-posay-productpage-sensitive-allergic-toleriane-riche-40ml-3433422405301-front.png",
+      "checkedOn": "2026-12-06",
+      "sha256": "0abf4c075975a5be72fbeaa5645c97555caad5316da7fbf1e8567afb6f54528f"
+    },
+    "real-maruderm-gentle-cleanser-400ml-20261130": {
+      "fileName": "real-maruderm-gentle-cleanser-400ml-20261130.png",
+      "sourcePage": "https://www.maruderm.com/urunler/hassas-atopik-ciltler-icin-yuz-temizleme-jeli",
+      "imageUrl": "https://cdn.maruderm.com/brands/mrd/images/products/1776726709066-a01f4c7d40fd5c2b425128d90c1a399d.png",
+      "checkedOn": "2026-12-06",
+      "sha256": "1c884f52139cf6d9bafadff2fe26746bd73e0a9b8dc7b9f5dcfbbb81add18f4f"
+    },
+    "real-maruderm-hyaluronic-cream-200ml-20261130": {
+      "fileName": "real-maruderm-hyaluronic-cream-200ml-20261130.png",
+      "sourcePage": "https://www.maruderm.com/urunler/hyaluronik-asit-nemlendirici-yuz-ve-vucut-cilt-bakim-kremi",
+      "imageUrl": "https://cdn.maruderm.com/brands/mrd/images/products/1776727647301-d1e4e2f03c2715b73bab2fdb9c8bc23e.png",
+      "checkedOn": "2026-12-06",
+      "sha256": "27323c50202d478311f60bb7cab73a51b51923555422a9989b696d14d051e2c7"
+    },
+    "real-maruderm-salicylic-cleanser-400ml-20261130": {
+      "fileName": "real-maruderm-salicylic-cleanser-400ml-20261130.png",
+      "sourcePage": "https://www.maruderm.com/urunler/karma-yagli-ciltlere-ozel-salisilik-asit-yuz-temizleme-jeli",
+      "imageUrl": "https://cdn.maruderm.com/brands/mrd/images/products/1776726772164-e9545b633a76dbd2d09aa7140bec700d.png",
+      "checkedOn": "2026-12-06",
+      "sha256": "b809dac252fa0359ee6045aa3fab1c1f3252dfc9ea71769b8d64932215deccd8"
+    },
+    "real-maruderm-spf50-cream-50ml-20261130": {
+      "fileName": "real-maruderm-spf50-cream-50ml-20261130.png",
+      "sourcePage": "https://www.maruderm.com/urunler/spf-50-nemlendirici-gunes-kremi",
+      "imageUrl": "https://cdn.maruderm.com/brands/mrd/images/products/1775833767869-c95868d55e5d0dde4c63f7686da1d710.png",
+      "checkedOn": "2026-12-06",
+      "sha256": "0768a2c48eb037b8452a6f6c4c2818bb20bb5267d58960bcbd32e16bbd3583d0"
+    },
+    "real-nivea-derma-uv-spf50-40ml-20261206": {
+      "fileName": "real-nivea-derma-uv-spf50-40ml-20261206.webp",
+      "sourcePage": "https://www.nivea.com.tr/urunler/derma-skin-clear-guenluek-uv-fluid-krem-40060001746860082.html",
+      "imageUrl": "https://assets.beiersdorf.com/-/media/images/e/6/3/2/2281b2b6dad445789b8522bbc6424d72-web_1010x1180_transparent_png.png?db=web&ctx=TR&hash=4C10A255F8EFA12631E65BB76F52F41C",
+      "checkedOn": "2026-12-06",
+      "sha256": "08c7558c3270f4bac884140c2eeb1797626817cc78e91808b7db4cea1818ba85"
+    },
+    "real-nivea-derma-clear-cleanser-150ml-20261206": {
+      "fileName": "real-nivea-derma-clear-cleanser-150ml-20261206.webp",
+      "sourcePage": "https://www.nivea.com.tr/urunler/nivea-derma-skin-clear-yuez-temizleme-jeli-40059009743960082.html",
+      "imageUrl": "https://assets.beiersdorf.com/-/media/images/4/4/c/f/3856ad31e9c84e3f9b5f5c728c150b07-web_1010x1180_transparent_png.png?db=web&ctx=TR&hash=08CBD791D13327DA253C6DE1D72DE12F",
+      "checkedOn": "2026-12-06",
+      "sha256": "b5fe0a887eb7ae66a07487557812baaf00fcb2733291e8f5f761482c5484a43c"
+    },
+    "real-bioderma-atoderm-cream-ultra-20261206": {
+      "fileName": "real-bioderma-atoderm-cream-ultra-20261206.png",
+      "sourcePage": "https://ask-naos.com.tr/product/atoderm-cream",
+      "imageUrl": "https://naos.dam-broadcast.com/cdn-cgi/image/width=300,height=340/medias/domain11863/media100788/236655-4oj09kp2q0.png",
+      "checkedOn": "2026-12-06",
+      "sha256": "b4dbcbe962ffe3fcfb80ed2626ddb882e7246f6e4060f90e288c17fef2d821ac"
+    },
+    "real-bioderma-atoderm-shower-gel-20261206": {
+      "fileName": "real-bioderma-atoderm-shower-gel-20261206.png",
+      "sourcePage": "https://ask-naos.com.tr/product/atoderm-shower-gel",
+      "imageUrl": "https://naos.dam-broadcast.com/cdn-cgi/image/width=300,height=340/medias/domain11863/media100661/198375-ahuv1ne360.png",
+      "checkedOn": "2026-12-06",
+      "sha256": "b600fb7a632ab99b751e433ec9abcc8cb4f0c62891094951947b7c3d3324b05a"
+    },
+    "real-bioderma-hydrabio-cream-20261206": {
+      "fileName": "real-bioderma-hydrabio-cream-20261206.png",
+      "sourcePage": "https://ask-naos.com.tr/product/hydrabio-cream",
+      "imageUrl": "https://naos.dam-broadcast.com/cdn-cgi/image/width=300,height=340/medias/domain11863/media100527/158365-7l2ul1gthe.png",
+      "checkedOn": "2026-12-06",
+      "sha256": "fe19c3f4e0e972d2cb2ca89f54e5cf2c6931edf6e1547cb5cc789d68c75ef023"
+    },
+    "real-bioderma-sebium-sensitive-20261206": {
+      "fileName": "real-bioderma-sebium-sensitive-20261206.jpg",
+      "sourcePage": "https://ask-naos.com.tr/product/sebium-sensitive",
+      "imageUrl": "https://ask-naos.com.tr/storage/product/67/image_src/46c1eb2038f2ab09d2f0e92bcb9f611d.jpeg",
+      "checkedOn": "2026-12-06",
+      "sha256": "61414e37f61650878156204abf60bf476f1c984ae5c909951540bdfbdc53423d"
+    },
+    "real-creamco-cloud-moisturizer-20261206": {
+      "fileName": "real-creamco-cloud-moisturizer-20261206.webp",
+      "sourcePage": "https://creamco.com.tr/products/cloud-moisturizer",
+      "imageUrl": "https://creamco.com.tr/cdn/shop/files/cloud-moisturizer-web-1_938728ad-6bde-47a4-9549-0af6dbc2ff68.jpg?v=1791354209&width=1200",
+      "checkedOn": "2026-12-06",
+      "sha256": "cdeaba298750088a49d8ae498b60cfa36c0823055d3027ff4960c5a63e44ddf0"
+    },
+    "real-creamco-cream-cleanser-20261206": {
+      "fileName": "real-creamco-cream-cleanser-20261206.webp",
+      "sourcePage": "https://creamco.com.tr/products/cream-cleanser",
+      "imageUrl": "https://creamco.com.tr/cdn/shop/files/1-cream-cleanser-mavi-web_72b149b8-62aa-4f0d-a1ce-4d899faabaac.jpg?v=1791355257&width=1200",
+      "checkedOn": "2026-12-06",
+      "sha256": "ce1c720e16d45d19178a0dc85350322802a74c83511c368f97584c19be1b3a66"
+    },
+    "real-creamco-everyday-pink-spf50-20261206": {
+      "fileName": "real-creamco-everyday-pink-spf50-20261206.webp",
+      "sourcePage": "https://creamco.com.tr/products/everyday-pink-spf",
+      "imageUrl": "https://creamco.com.tr/cdn/shop/files/1-everyday-pink-spf-web_cd2775b7-18ee-4725-a9a6-ae8a53f21133.jpg?v=1794482463&width=1200",
+      "checkedOn": "2026-12-06",
+      "sha256": "d4cbd9db8f9e0291689f2cbc3051c8896c36ab79efccc4228e3da2df8263eb35"
+    },
+    "real-creamco-everyday-spf50-20261206": {
+      "fileName": "real-creamco-everyday-spf50-20261206.webp",
+      "sourcePage": "https://creamco.com.tr/products/everyday-spf",
+      "imageUrl": "https://creamco.com.tr/cdn/shop/files/1-everyday-spf-beyaz-web_da404c66-ced1-4c25-81dd-ab8723c7c074.jpg?v=1791353860&width=1200",
+      "checkedOn": "2026-12-06",
+      "sha256": "3c0b6d1bae5b3cab4ff99d1609f120a965756bead2f63af2986243e36904c1bd"
+    },
+    "real-creamco-hyaluronic-jelly-100ml-20261206": {
+      "fileName": "real-creamco-hyaluronic-jelly-100ml-20261206.webp",
+      "sourcePage": "https://creamco.com.tr/products/hyaluronic-acid-glow-jelly-cleanser-100ml",
+      "imageUrl": "https://creamco.com.tr/cdn/shop/files/1-glow-jelly-cleanser-100ml-web_63e85ade-60d9-442c-b25c-758dab14aff8.jpg?v=1791355101&width=1200",
+      "checkedOn": "2026-12-06",
+      "sha256": "72e0cf91ecc8cdc936ddb2465c4942d903a5a7ebf61231a71e381b7eae0c8912"
+    },
+    "real-creamco-moisturizer-20261206": {
+      "fileName": "real-creamco-moisturizer-20261206.webp",
+      "sourcePage": "https://creamco.com.tr/products/moisturizer",
+      "imageUrl": "https://creamco.com.tr/cdn/shop/files/moisturizer-pembe-1-web_943c4b43-14a8-4873-b387-04e4528037c5.jpg?v=1791354164&width=1200",
+      "checkedOn": "2026-12-06",
+      "sha256": "c79bc793d35c5fa7664a5ddff427747e79be37675affc8b7849e05f128239825"
+    },
+    "real-avene-trixera-cleanser-us-20261206": {
+      "fileName": "real-avene-trixera-cleanser-us-20261206.webp",
+      "sourcePage": "https://www.eislerchemist.com/products/trixera-nutrition-nutri-fluid-cleanser-13-5-fl-oz",
+      "imageUrl": "https://www.eislerchemist.com/cdn/shop/products/1_2a30fd82-86f8-4cf4-aa06-f4dca0e2de22_1024x1024.jpg?v=1577144965",
+      "sourceNote": "ABD mağazası ürün görseli; 13.5 fl oz TriXera Nutrition Nutri-Fluid Cleanser. İçerik kaynağı değiştirilmedi.",
+      "checkedOn": "2026-12-06",
+      "sha256": "9cef53a716e584f6ffdf6fa9042b376b0987332b8bce911a09304b96af85ee0f"
+    },
+    "real-bioderma-atoderm-intensive-gel-20261206": {
+      "fileName": "real-bioderma-atoderm-intensive-gel-20261206.jpg",
+      "sourcePage": "https://www.bioderma.com.tr/urunlerimiz/atoderm/intensive-foaming-gel",
+      "imageUrl": "https://www.bioderma.com.tr/sites/tr/files/styles/product_packshot_slider/public/products/%7B156766%7D_%7B%7D_%7B28124%7D.jpg?itok=5LYTv74a",
+      "checkedOn": "2026-12-06",
+      "sha256": "71c9e3467e51bec352d1f238319d14d54c2f7253c0eb5608dcf69d27ab08d849"
+    },
+    "real-bioderma-hydrabio-light-20261206": {
+      "fileName": "real-bioderma-hydrabio-light-20261206.jpg",
+      "sourcePage": "https://www.bioderma.com.tr/urunlerimiz/hydrabio/light-cream",
+      "imageUrl": "https://www.bioderma.com.tr/sites/tr/files/styles/product_packshot_slider/public/products/%7B197331%7D_%7B%7D_%7B28370C%7D.jpg?itok=DfaRet0f",
+      "checkedOn": "2026-12-06",
+      "sha256": "e0f90407e5bd6e641f743ae1ded80fa2739e959585fa8065bcf1bd74bd255ff9"
+    },
+    "real-bioderma-akn-mat-spf30-20261206": {
+      "fileName": "real-bioderma-akn-mat-spf30-20261206.jpg",
+      "sourcePage": "https://www.bioderma.com.tr/urunlerimiz/photoderm/akn-mat-spf30",
+      "imageUrl": "https://www.bioderma.com.tr/sites/tr/files/styles/product_packshot_slider/public/products/%7B156979%7D_%7B%7D_%7B28481B%7D.jpg?itok=TmssiCXO",
+      "checkedOn": "2026-12-06",
+      "sha256": "17b8c71735ea7330b8faf12dcb0d7f2f866754187c39b1843bf449791e428e7d"
+    },
+    "real-bioderma-photoderm-cream-20261206": {
+      "fileName": "real-bioderma-photoderm-cream-20261206.jpg",
+      "sourcePage": "https://www.bioderma.com.tr/urunlerimiz/photoderm/cream-spf50",
+      "imageUrl": "https://www.bioderma.com.tr/sites/tr/files/styles/product_packshot_slider/public/products/%7B157042%7D_%7B%7D_%7B28540D%7D.jpg?itok=xXzXVlZA",
+      "checkedOn": "2026-12-06",
+      "sha256": "64577be9d336fa02d4f2cc03ebcf533d3edb362f9d51f01f6d3f01ef08fbabc4"
+    },
+    "real-bioderma-photoderm-lait-ultra-20261206": {
+      "fileName": "real-bioderma-photoderm-lait-ultra-20261206.png",
+      "sourcePage": "https://www.bioderma.com.tr/urunlerimiz/photoderm/lait-ultra-spf50",
+      "imageUrl": "https://www.bioderma.com.tr/sites/tr/files/styles/product_packshot_slider/public/2026-06/Photoderm-Lait-ultra-SPF50plus-28560A-MADjan26.png?itok=6LEwg9AN",
+      "checkedOn": "2026-12-06",
+      "sha256": "1248160eedc0cd3b04ff8c2df08c4ef0cc2b6e201ca83007d2e1a83c69b10350"
+    },
+    "real-bioderma-nude-light-spf50-20261206": {
+      "fileName": "real-bioderma-nude-light-spf50-20261206.jpg",
+      "sourcePage": "https://www.bioderma.com.tr/urunlerimiz/photoderm/nude-touch-spf50-light",
+      "imageUrl": "https://www.bioderma.com.tr/sites/tr/files/styles/product_packshot_slider/public/products/%7B157132%7D_%7B%7D_%7B28588B%7D.jpg?itok=gVqKiBwS",
+      "checkedOn": "2026-12-06",
+      "sha256": "d7a0117c916e003d661beb84512dd3a7665662f1456f84c8cdb38e6c71eb1d33"
+    },
+    "real-bioderma-xdefense-fluid-20261206": {
+      "fileName": "real-bioderma-xdefense-fluid-20261206.jpg",
+      "sourcePage": "https://www.bioderma.com.tr/urunlerimiz/photoderm/xdefense-ultra-fluid-spf50",
+      "imageUrl": "https://www.bioderma.com.tr/sites/tr/files/styles/product_packshot_slider/public/products/Packshot_Photoderm%20XDefense%20Invisible%20SPF50%2028599.jpg?itok=0gV8ldhx",
+      "checkedOn": "2026-12-06",
+      "sha256": "355901535ed8b57af368279ffe7cb50676ee145b8c1d00b66c529a01470a822e"
+    },
+    "real-bioderma-sebium-foaming-gel-20261206": {
+      "fileName": "real-bioderma-sebium-foaming-gel-20261206.png",
+      "sourcePage": "https://www.bioderma.com.tr/urunlerimiz/sebium/foaming-gel",
+      "imageUrl": "https://www.bioderma.com.tr/sites/tr/files/styles/product_packshot_slider/public/2026-06/Sebium-Gel-moussant-F400ml-28664B-MADDec25%20%281%29.png?itok=bDvLEQSI",
+      "checkedOn": "2026-12-06",
+      "sha256": "a937a031f4f635f931afd6584365854d04bdec64a87ded17c5fc834dd5813930"
+    },
+    "real-bioderma-sebium-foaming-active-20261206": {
+      "fileName": "real-bioderma-sebium-foaming-active-20261206.png",
+      "sourcePage": "https://www.bioderma.com.tr/urunlerimiz/sebium/foaming-gel-active",
+      "imageUrl": "https://www.bioderma.com.tr/sites/tr/files/styles/product_packshot_slider/public/2026-07/Sebium-Gel-moussant-actif-T200ml.png?itok=Sx9DrnQD",
+      "checkedOn": "2026-12-06",
+      "sha256": "e5e3a6ce05be7287243ec45efd6020718c7498f4aec81b81244539101a811899"
+    },
+    "real-bioderma-sebium-mat-sa-20261206": {
+      "fileName": "real-bioderma-sebium-mat-sa-20261206.jpg",
+      "sourcePage": "https://www.bioderma.sa/our-products/sebium/mat-control",
+      "imageUrl": "https://www.bioderma.sa/sites/sa/files/styles/product_packshot_slider/public/products/Packshot__Sebium%20Mat%20Control%20T30ml%2028658B%20MAD%20Juin%202020.jpeg.jpg?itok=rpbtodN7",
+      "checkedOn": "2026-12-06",
+      "sha256": "06728c4896a41f59c37d811a2ccbbad888988127b6e6962f62403cadbfe8d61a"
+    },
+    "real-lrp-effaclar-mat-fr-20261206": {
+      "fileName": "real-lrp-effaclar-mat-fr-20261206.webp",
+      "sourcePage": "https://www.laroche-posay.fr/besoins/preoccupations/imperfections--boutons--brillance",
+      "imageUrl": "https://www.laroche-posay.fr/dw/image/v2/AAQP_PRD/on/demandware.static/-/Sites-lrp-ng-master-catalog/fr_FR/dw5a310364/LRP_Product/Effaclar/3337872413025_Effaclar-Mat_40ml_01_La-Roche-Posay.webp?q=70&sfrm=jpg&sw=600",
+      "checkedOn": "2026-12-06",
+      "sha256": "fd8fa91a30df318fb199de16dc2e54994b8225d93e7bbbad6b3a49185803493d"
+    },
+    "real-nivea-soft-300ml-20261206": {
+      "fileName": "real-nivea-soft-300ml-20261206.png",
+      "sourcePage": "https://www.dm.pl/nivea-krem-intensywnie-nawilzajacy-soft-p4005900009319.html",
+      "imageUrl": "https://products.dm-static.com/images/f_auto%2Cq_auto%2Cc_fit%2Ch_440%2Cw_500/v1747431971/assets/pas/images/ac59bf5f-177a-4e03-af88-b71da4968e32/nivea-krem-intensywnie-nawilzajacy-soft",
+      "sourceNote": "300 mL Nivea Soft ambalaj görseli. Pazar ve ambalaj sürümü farklı olabilir; mevcut içerik kaydı bu fotoğraftan türetilmedi ve değiştirilmedi.",
+      "checkedOn": "2026-12-06",
+      "sha256": "0608785f358a4ca3c7f540d9a9ce8323d6c03f3dc3dd343c38565f5a39d1a8ff"
+    }
+  }
+}
